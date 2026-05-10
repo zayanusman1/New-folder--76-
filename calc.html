@@ -5,10 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
     <link rel="stylesheet" href="calc.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:600,700" rel="stylesheet">
 </head>
 <body>
 <div id="container">
     <div id="calculator">
+        <div id="result">
+            <div id="history">
+                <p id="history-value"></p>
+            </div>
+            <div id="output">
+                <p id="output-value"></p>
+            </div>
+        </div>
         <div id="keyboard">
             <button class="opperator" id="clear">C</button>
             <button class="opperator" id="divide">/</button>
@@ -30,4 +40,5 @@
         </div>
     </div>
 </div>
+<script src="calc.js"></script>
 </body>
